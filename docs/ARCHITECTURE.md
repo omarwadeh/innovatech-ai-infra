@@ -164,7 +164,7 @@ sequenceDiagram
 
 ---
 
-## 📊 Data Flow: Employee Onboarding
+## 🔄 Data Flow: Employee Onboarding
 
 ```mermaid
 %%{init: {'theme':'dark'}}%%
